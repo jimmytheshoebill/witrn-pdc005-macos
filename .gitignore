@@ -1,0 +1,7 @@
+.build/
+backup/
+vendor/
+dist/
+.DS_Store
+re/
+NOTES.local.md

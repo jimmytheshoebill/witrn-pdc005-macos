@@ -61,3 +61,6 @@ Not tried or checked: [PDC005-Studio](https://github.com/kubbur/PDC005-Studio) (
 
 ## How it was made
 Written with Claude Code, by studying WITRN's Windows app and the cable's own code. No WITRN files are included.
+
+## License
+[MIT](LICENSE)
